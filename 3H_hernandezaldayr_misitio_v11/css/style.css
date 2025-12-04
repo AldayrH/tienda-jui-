@@ -1,0 +1,630 @@
+:root {
+  --color-principal: #d99faf;
+  --color-secundario: #a8c3b2;
+  --color-acento: #f5e1a4;
+  --color-contraste: #2e2e2e;
+  --blanco: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Lora', serif;
+  color: var(--color-contraste);
+  background-color: #faf9f9;
+  line-height: 1.6;
+}
+
+.header-top {
+  background: var(--color-secundario);
+  color: var(--color-contraste);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5em 1.5em;
+  font-size: 0.9em;
+}
+
+.contacto,
+.redes {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.icon {
+  font-size: 1.5em;
+  transition: transform 0.3s ease;
+}
+
+.icon:hover {
+  transform: scale(1.2);
+}
+
+.header-bottom {
+  background: linear-gradient(90deg, var(--color-principal), var(--color-contraste));
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8em 2em;
+}
+
+.logo_img {
+  height: 80px;
+  transition: transform 0.3s ease;
+}
+
+.logo_img:hover {
+  transform: scale(1.1);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: var(--blanco);
+  font-family: 'Raleway', sans-serif;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: var(--color-acento);
+}
+
+.hero1 {
+  height: 90vh;
+  background: url('../img/fondo de pantalla web.jpeg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero1::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(46, 46, 46, 0.6);
+}
+
+.hero1 h1 {
+  position: relative;
+  z-index: 1;
+  color: var(--blanco);
+  font-family: 'DM Serif Display', serif;
+  font-size: 2.8em;
+  line-height: 1.3;
+  text-shadow: 0 0 10px var(--color-principal);
+}
+
+main {
+  padding: 3em 1em;
+}
+
+main h2 {
+  text-align: center;
+  font-family: 'DM Serif Display', serif;
+  font-size: 2.2em;
+  margin-bottom: 1em;
+}
+
+.contenedor-servicios {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2em;
+}
+
+.servicio {
+  background: #fff;
+  border: 2px solid var(--color-principal);
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  padding: 1.5em;
+  width: 320px;
+  text-align: center;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.servicio:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.servicio i {
+  font-size: 2.5em;
+  color: var(--color-secundario);
+  margin-bottom: 0.5em;
+}
+
+.servicio h3 {
+  font-family: 'Raleway', sans-serif;
+  font-size: 1.6em;
+  color: var(--color-principal);
+  margin-bottom: 0.4em;
+}
+
+.servicio p,
+.servicio li {
+  font-size: 1em;
+  line-height: 1.4;
+}
+
+details {
+  margin-top: 1em;
+}
+
+details summary {
+  cursor: pointer;
+  font-family: 'Cormorant', serif;
+  font-size: 1.1em;
+  color: var(--color-acento);
+}
+
+details img {
+  margin-top: 1em;
+  width: 100%;
+  border-radius: 12px;
+}
+
+.hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--blanco);
+}
+
+.video-fondo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(46, 46, 46, 0.6);
+  z-index: 1;
+}
+
+.texto-hero {
+  position: relative;
+  z-index: 2;
+  padding: 20px;
+}
+
+.texto-hero h1 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 3em;
+  color: var(--color-acento);
+  text-shadow: 0 2px 8px #000;
+}
+
+.texto-hero p {
+  font-family: 'Raleway', sans-serif;
+  font-size: 1.2em;
+}
+
+.ofrecemos {
+  text-align: center;
+  padding: 80px 20px;
+  background-color: #fff;
+}
+
+.ofrecemos h2 {
+  font-family: 'DM Serif Display', serif;
+  color: var(--color-principal);
+  margin-bottom: 50px;
+}
+
+.contenedor-ofertas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+
+.item {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  width: 300px;
+  transition: transform .3s ease;
+}
+
+.item:hover {
+  transform: scale(1.05);
+}
+
+.item img {
+  width: 100%;
+  height: 220px;
+  border-radius: 16px 16px 0 0;
+  object-fit: cover;
+}
+
+.item h3 {
+  font-family: 'Raleway', sans-serif;
+  margin: 15px 0 5px;
+}
+
+.item p {
+  padding: 0 15px 20px;
+}
+
+.equipo {
+  padding: 80px 20px;
+  text-align: center;
+  background-color: var(--color-secundario);
+  color: var(--blanco);
+}
+
+.equipo h2 {
+  font-family: 'DM Serif Display', serif;
+  margin-bottom: 40px;
+}
+
+.perfil {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  max-width: 700px;
+  margin: auto;
+}
+
+.perfil img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 5px solid var(--color-acento);
+  object-fit: cover;
+}
+
+.perfil .texto h3 {
+  font-family: 'Raleway', sans-serif;
+  font-size: 1.5em;
+  color: var(--color-acento);
+}
+
+.perfil .texto p {
+  font-size: 1.1em;
+  max-width: 600px;
+  margin: 10px auto;
+}
+
+.cta {
+  text-align: center;
+  padding: 60px 0;
+  background: linear-gradient(90deg, var(--color-principal), var(--color-secundario));
+}
+
+.btn {
+  background: var(--color-acento);
+  color: var(--color-contraste);
+  padding: 15px 35px;
+  border-radius: 40px;
+  text-decoration: none;
+  font-family: 'Raleway', sans-serif;
+  font-weight: 600;
+  transition: all .3s ease;
+}
+
+.btn:hover {
+  background: var(--color-contraste);
+  color: var(--blanco);
+}
+
+footer {
+  text-align: center;
+  background: var(--color-contraste);
+  color: var(--blanco);
+  padding: 20px;
+  font-size: 0.9em;
+}
+:root {
+    --color-principal: #d99faf;
+    --color-secundario: #abc3b2;
+    --color-acento: #f5e1a4;
+    --color-contraste: #2e2e2e;
+    --color-fondo: #faf7f8;
+}
+
+body {
+    margin: 0;
+    font-family: "Lora", serif;
+    background-color: var(--color-fondo);
+    color: var(--color-contraste);
+}
+
+h1, h2 {
+    font-family: "DM Serif Display", serif;
+    color: var(--color-principal);
+    letter-spacing: 1px;
+}
+
+h3, h4 {
+    font-family: "Raleway", sans-serif;
+    color: var(--color-secundario);
+    font-weight: 600;
+}
+
+blockquote, .cita-jui {
+    font-family: "Cormorant", serif;
+    font-size: 1.2rem;
+    color: var(--color-acento);
+    border-left: 4px solid var(--color-acento);
+    padding-left: 12px;
+    margin: 1.5rem 0;
+}
+
+.productos {
+    margin: 40px;
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.producto {
+    background: radial-gradient(circle at 0 0, rgba(217, 159, 175, 0.18), transparent 55%),
+                radial-gradient(circle at 100% 100%, rgba(171, 195, 178, 0.18), transparent 55%),
+                #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 18px;
+    border-radius: 18px;
+    border: 1px solid rgba(0,0,0,0.06);
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.06);
+    position: relative;
+    overflow: hidden;
+}
+
+.producto::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(245, 225, 164, 0.18), transparent 40%, rgba(217, 159, 175, 0.14));
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+    pointer-events: none;
+}
+
+.producto:hover::before {
+    opacity: 1;
+}
+
+.producto:hover {
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    transform: translateY(-10px) scale(1.02);
+}
+
+.producto img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 16px;
+    margin-bottom: 10px;
+    border: 2px solid rgba(255,255,255,0.8);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+}
+
+.producto h3 {
+    font-family: "Raleway", sans-serif;
+    font-size: 1.1rem;
+    margin: 10px 0 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.producto p {
+    margin: 4px 0 10px;
+    font-size: 0.95rem;
+    opacity: 0.9;
+}
+
+.tachado {
+    text-decoration: line-through;
+    color: gray;
+    font-size: 0.9rem;
+    margin-right: 6px;
+}
+
+.descuento {
+    display: inline-block;
+    background-color: var(--color-secundario);
+    padding: 5px 10px;
+    color: #ffffff;
+    border-radius: 999px;
+    font-family: "Raleway", sans-serif;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.oferta {
+    font-weight: 900;
+    color: var(--color-principal);
+    font-size: 22px;
+    font-family: "DM Serif Display", serif;
+}
+
+.badge-categoria {
+    position: absolute;
+    top: 10px;
+    left: 12px;
+    background-color: rgba(46, 46, 46, 0.85);
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-family: "Raleway", sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.btn-jui {
+    margin-top: 10px;
+    background: var(--color-principal);
+    color: #ffffff;
+    padding: 10px 22px;
+    border-radius: 999px;
+    border: none;
+    cursor: pointer;
+    font-family: "Raleway", sans-serif;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    transition: 0.25s ease;
+}
+
+.btn-jui:hover {
+    background: var(--color-secundario);
+    transform: translateY(-2px) scale(1.03);
+}
+
+.glow-text {
+    text-shadow: 0 0 10px rgba(217, 159, 175, 0.8),
+                 0 0 20px rgba(171, 195, 178, 0.8);
+}
+
+.hero-jui {
+    text-align: center;
+    padding: 40px 20px;
+    background: radial-gradient(circle at 20% 20%, rgba(217, 159, 175, 0.23), transparent 60%),
+                radial-gradient(circle at 80% 80%, rgba(171, 195, 178, 0.23), transparent 60%),
+                #fdf8fb;
+}
+
+.tienda {
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.tienda h1 {
+    text-align: center;
+    font-family: "DM Serif Display", serif;
+    color: var(--color-principal);
+    margin-bottom: 40px;
+    font-size: 2.6rem;
+}
+
+
+.productos {
+    display: grid;
+    gap: 35px;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    padding: 10px;
+}
+
+.producto {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 18px;
+    border: 1px solid rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+}
+
+.producto:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+
+
+.producto img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+.producto h3 {
+    font-family: "Raleway", sans-serif;
+    font-size: 1.1rem;
+    margin: 14px 0 6px;
+    font-weight: 600;
+    color: var(--color-contraste);
+}
+
+.producto p {
+    font-size: 0.95rem;
+    font-family: "Lora", serif;
+    margin-bottom: 6px;
+    opacity: 0.85;
+}
+
+
+.precio {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.tachado {
+    text-decoration: line-through;
+    color: #b4b4b4;
+    font-size: 0.9rem;
+}
+
+.oferta {
+    font-family: "DM Serif Display", serif;
+    color: var(--color-principal);
+    font-size: 1.5rem;
+}
+
+.descuento {
+    background: var(--color-secundario);
+    color: #fff;
+    font-size: 0.75rem;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-family: "Raleway", sans-serif;
+    text-transform: uppercase;
+    width: max-content;
+}
+
+.btn-jui {
+    margin-top: 15px;
+    background: var(--color-principal);
+    color: white;
+    padding: 12px 22px;
+    border-radius: 999px;
+    border: none;
+    font-family: "Raleway", sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: center;
+}
+
+.btn-jui:hover {
+    background: var(--color-secundario);
+    transform: translateY(-2px);
+}

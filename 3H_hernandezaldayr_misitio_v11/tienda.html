@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tienda JUI</title>
+
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Lora&family=Raleway:wght@400;600&family=Cormorant:wght@400;600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --color-principal: #d99faf;
+      --color-secundario: #abc3b2;
+      --color-acento: #f5e1a4;
+      --color-contraste: #2e2e2e;
+    }
+
+    .producto { 
+      animation: fadeIn 0.8s ease forwards;
+      opacity: 0;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(15px);} 
+      to {opacity: 1; transform: translateY(0);} 
+    }
+
+    .producto:hover {
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+  </style>
+ <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<section class="tienda">
+  <h1>Universo JUI</h1>
+
+  <div class="productos">
+
+    <div class="producto">
+      <img src="img/perfume lunar.png" alt="Perfume JUI" />
+      <h3>Perfume "Esencia Lunar"</h3>
+      <p>Fragancia artesanal con toques florales y vainilla cálida.</p>
+
+      <div class="precio">
+        <span class="tachado">$29.990</span>
+        <span class="oferta">$19.990</span>
+      </div>
+      <span class="descuento">-33%</span>
+
+      <button class="btn-jui">Agregar al carrito</button>
+    </div>
+
+    
+    <div class="producto">
+      <img src="img/polera oversdise.png" alt="Polera JUI" />
+      <h3>Polera Oversize JUI</h3>
+      <p>Diseño premium, suave, cómoda y con estilo urbano elegante.</p>
+
+      <div class="precio">
+        <span class="tachado">$24.990</span>
+        <span class="oferta">$17.990</span>
+      </div>
+      <span class="descuento">-28%</span>
+
+      <button class="btn-jui">Agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+      <img src="img/skin care dorado.png" alt="SkinCare JUI" />
+      <h3>Set Skincare Oro</h3>
+      <p>Cuidado facial nutritivo con extractos botánicos premium.</p>
+
+      <div class="precio">
+        <span class="tachado">$39.990</span>
+        <span class="oferta">$27.990</span>
+      </div>
+      <span class="descuento">-30%</span>
+
+      <button class="btn-jui">Agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+      <img src="img/videojuego.png" alt="Videojuego JUI" />
+      <h3>Juego Digital: "Neon Realms"</h3>
+      <p>Aventura inmersiva futurista con banda sonora atmosférica.</p>
+
+      <div class="precio">
+        <span class="tachado">$49.990</span>
+        <span class="oferta">$29.990</span>
+      </div>
+      <span class="descuento">-40%</span>
+
+      <button class="btn-jui">Agregar al carrito</button>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>
